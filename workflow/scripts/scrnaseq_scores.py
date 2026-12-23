@@ -1,10 +1,9 @@
 # ==============================================================================
 # Project     : Autoimmune Multi-Omics AI (autoimmune-multiomics-ai)
 # File        : workflow/scripts/scrnaseq_scores.py
-# Purpose     : Pseudobulk counts per donor x cell type, then program scores on
-#               log-CPM.
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # License     : MIT (see LICENSE)
 # ==============================================================================
 

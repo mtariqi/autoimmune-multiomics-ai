@@ -1,10 +1,9 @@
 # ==============================================================================
 # Project     : Autoimmune Multi-Omics AI (autoimmune-multiomics-ai)
 # File        : workflow/rules/demo.smk
-# Purpose     : End-to-end demo on synthetic data: data standards ->
-#               metabolomics -> ML + explanations -> network.
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # License     : MIT (see LICENSE)
 # ==============================================================================
 

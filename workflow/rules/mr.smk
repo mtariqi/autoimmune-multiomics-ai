@@ -1,10 +1,9 @@
 # ==============================================================================
 # Project     : Autoimmune Multi-Omics AI (autoimmune-multiomics-ai)
 # File        : workflow/rules/mr.smk
-# Purpose     : Aim 2 preliminary: two-sample Mendelian randomization, fatty
-#               acids -> RA (and reverse).
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # License     : MIT (see LICENSE)
 # ==============================================================================
 

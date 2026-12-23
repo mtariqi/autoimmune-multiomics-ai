@@ -1,10 +1,9 @@
 # ==============================================================================
 # Project     : Autoimmune Multi-Omics AI (autoimmune-multiomics-ai)
 # File        : src/autoimmune_mo/metabolomics/__init__.py
-# Purpose     : Metabolomics: QC, imputation, transformation, fatty-acid ratios
-#               and differential analysis.
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # License     : MIT (see LICENSE)
 # ==============================================================================
 
