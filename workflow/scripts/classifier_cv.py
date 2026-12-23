@@ -1,9 +1,9 @@
 # ==============================================================================
 # Project     : Autoimmune Multi-Omics AI (autoimmune-multiomics-ai)
 # File        : workflow/scripts/classifier_cv.py
-# Purpose     : Nested CV on a secure fatty-acid table (one row per sample).
-# Author      : Md Tariqul Islam
-# Institution : Northeastern University | Bioinformatics Department
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
 # License     : MIT (see LICENSE)
 # ==============================================================================
 
